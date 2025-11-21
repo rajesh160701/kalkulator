@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#000000"
+    android:padding="12dp">
+
+    <!-- BAGIAN KIRI: DISPLAY -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end|center_vertical"
+            android:text="0"
+            android:textSize="48sp"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#AAAAAA"
+            android:textSize="18sp"
+            android:gravity="end"
+            android:paddingRight="6dp"
+            android:paddingBottom="16dp"/>
+    </LinearLayout>
+
+    <!-- BAGIAN KANAN: TOMBOL -->
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.3"
+        android:columnCount="4"
+        android:padding="0dp">
+
+        <!-- ROW 1 -->
+        <Button android:id="@+id/btnClear" android:text="C"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btnPercent" android:text="%"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btnDivide" android:text="÷"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1" android:textSize="22sp"/>
+
+        <Button android:id="@+id/btnMultiply" android:text="×"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1" android:textSize="22sp"/>
+
+        <!-- ROW 2 -->
+        <Button android:id="@+id/btn7" android:text="7"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn8" android:text="8"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn9" android:text="9"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnMinus" android:text="-"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <!-- ROW 3 -->
+        <Button android:id="@+id/btn4" android:text="4"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn5" android:text="5"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn6" android:text="6"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnPlus" android:text="+"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <!-- ROW 4 -->
+        <Button android:id="@+id/btn1" android:text="1"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn2" android:text="2"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btn3" android:text="3"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnEquals" android:text="="
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_rowSpan="2"
+            android:textSize="22sp"
+            android:layout_columnWeight="1"/>
+
+        <!-- ROW 5 -->
+        <Button android:id="@+id/btn0" android:text="0"
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="2"
+            android:layout_columnSpan="2"/>
+
+        <Button android:id="@+id/btnDot" android:text="."
+            android:layout_width="0dp" android:layout_height="70dp"
+            android:layout_columnWeight="1"/>
+
+    </GridLayout>
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bgColor">#000000</color>
+    <color name="displayBg">#1C1C1C</color>
+
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#CCCCCC</color>
+
+    <color name="buttonBg">#333333</color>
+    <color name="buttonText">#FFFFFF</color>
+</resources>
